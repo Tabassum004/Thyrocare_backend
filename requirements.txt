@@ -1,0 +1,12 @@
+asgiref==3.8.1
+Django==4.2.20
+djangorestframework==3.16.0
+joblib==1.5.1
+numpy==2.0.2
+scikit-learn==1.6.1
+scipy==1.13.1
+sqlparse==0.5.3
+threadpoolctl==3.6.0
+typing-extensions==4.13.2
+tzdata==2025.2
+xgboost==2.1.4
